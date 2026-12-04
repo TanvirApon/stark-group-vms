@@ -1,4 +1,10 @@
 package com.vms.backend.vehicle.entity;
 
-public class VehicleStatus {
+
+// for checking the current vehicle status
+
+public enum VehicleStatus {
+    ACTIVE,
+    INACTIVE,
+    MAINTENANCE
 }
