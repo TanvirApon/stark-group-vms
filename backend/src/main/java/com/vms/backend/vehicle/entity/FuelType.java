@@ -1,4 +1,13 @@
 package com.vms.backend.vehicle.entity;
 
-public class FuelType {
+
+// Added Fuel type for fuel expense, maintenance planning, dashboard
+
+public enum FuelType {
+    PETROL,
+    OCTANE,
+    DIESEL,
+    CNG,
+    HYBRID,
+    OTHER
 }
