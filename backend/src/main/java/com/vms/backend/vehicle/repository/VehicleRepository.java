@@ -1,9 +1,11 @@
 package com.vms.backend.vehicle.repository;
 
 import com.vms.backend.vehicle.entity.Vehicle;
+import com.vms.backend.vehicle.entity.VehicleStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 
+import java.util.List;
 import java.util.Optional;
 
 public interface VehicleRepository extends
@@ -13,13 +15,16 @@ public interface VehicleRepository extends
     // Check whether a vehicle number already exists
     boolean existsByVehicleNumberIgnoreCase(String vehicleNumber);
 
+    // Find vehicles by status
+    List<Vehicle> findByStatus(VehicleStatus status);
+
     // Find vehicle using registration number
     Optional<Vehicle> findByVehicleNumberIgnoreCase(String vehicleNumber);
 
     // Search vehicles by brand
-    java.util.List<Vehicle> findByBrandContainingIgnoreCase(String brand);
+    List<Vehicle> findByBrandContainingIgnoreCase(String brand);
 
     // Search vehicles by model
-    java.util.List<Vehicle> findByModelContainingIgnoreCase(String model);
+    List<Vehicle> findByModelContainingIgnoreCase(String model);
 
 }

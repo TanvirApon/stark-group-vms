@@ -7,7 +7,7 @@ public interface VehicleService {
 
     VehicleResponse createVehicle(VehicleCreateRequest request);
 
-    VehicleResponse getVehicleById(String id);
+    VehicleResponse getVehicleById(Long id);
 
     Page<VehicleResponse> getAllVehicles(VehicleFilterRequest filter);
 
