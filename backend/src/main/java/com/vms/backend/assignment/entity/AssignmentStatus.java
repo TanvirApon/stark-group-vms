@@ -1,4 +1,6 @@
 package com.vms.backend.assignment.entity;
 
-public class AssignmentStatus {
+public enum AssignmentStatus {
+    ACTIVE,
+    COMPLETED
 }
